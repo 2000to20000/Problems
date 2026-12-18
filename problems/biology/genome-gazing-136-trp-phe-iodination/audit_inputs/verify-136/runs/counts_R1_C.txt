@@ -1,5 +1,0 @@
-run	R1_C
-file	Biodiversity_C_Baltica_T240_R1_C_27Jan16_Arwen_15-07-13.mzML.gz
-size_bytes	196977048
-ms1	7756
-ms2	43803

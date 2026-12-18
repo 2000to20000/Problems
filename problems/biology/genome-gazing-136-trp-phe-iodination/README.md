@@ -33,4 +33,4 @@ That command checks the formula list, the nine Pfam HMM checksums, the retained 
 | `*136.py` | Analysis and verification scripts |
 | `results136/` | Derived tables |
 | `public136/` | Download manifests and Pfam HMM profiles |
-| `audit_inputs/verify-136/` | Retained audit tables, sequences, and structures |
+| `audit_inputs/verify-136/` | Tables, sequences, structures, and hash targets the scripts and report still use |

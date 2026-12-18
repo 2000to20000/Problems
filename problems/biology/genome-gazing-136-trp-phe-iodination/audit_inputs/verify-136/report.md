@@ -1,3 +1,5 @@
+> Authoritative write-up: [REPORT.md](../../REPORT.md). The hash list at the end of this file is what `archive136.py` checks.
+
 # #136 (bacterial Trp/Phe iodination): six-run audit of PXD010000 *C. baltica* 18
 
 Updated Dec 17, 2026, ~3:35 PM ET. The earlier two-run report is kept as `report_2run.md`. Jake said he will review this for correctness, so every script, parameter, checksum and table is listed below.

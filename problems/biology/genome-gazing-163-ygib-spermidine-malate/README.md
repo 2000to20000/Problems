@@ -35,4 +35,4 @@ These commands use `results/` and `conjecture-163-artifacts.zip`. They do not do
 | [REPORT.md](./REPORT.md) | Full technical write-up |
 | `*163.py` | Analysis and verification scripts |
 | `results/` | Centroided spectra, product-ion matches, chain assignments, and family tables |
-| `conjecture-163-artifacts.zip` | Archive read by `audit163.py` and `fetch163.py` |
+| `conjecture-163-artifacts.zip` | Thirteen data files read by `audit163.py`, `fetch163.py`, and `bottom163.py` |

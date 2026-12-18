@@ -1,3 +1,5 @@
+> **Superseded historical audit note.** This file is an earlier check, kept because the report cites it. The authoritative write-up is [REPORT.md](../../REPORT.md). These claims below are superseded: the peptide formula `C56H77N17O18I` (the report uses `C55H74N17O18I` at 1387.444245 Da); the ~95% occupancy reading of intensity ratios; the W97 distance of 10.35 Å and the statement that W97 is not in the pocket; the description of PF07593 as a red herring; the claim of zero need for iodoacetamide in the second-laboratory sample; and the assignment of the 1444.362 Da species to `H−1 Ni`.
+
 # Verification checks 1, 3, 4 for genome-gazing #136
 ## Cellulophaga SusD Trp iodination — WP_029444996.1 / GTDWGDNGVWR
 
