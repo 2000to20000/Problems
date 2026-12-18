@@ -1,0 +1,10 @@
+sha256	bytes	url
+c0618e3620f6a1bba21d07a6005d38fc6e8e581c8145fa28183f7a4613e0434c	369104	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/508/175/GCA_964508175.1_SRP092796_co4_679/GCA_964508175.1_SRP092796_co4_679_genomic.fna.gz
+54f8ff86d6ea1efc3bef3bed4315a579b8f08c2ac9c130e749f0b41faa19def2	1643748	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/965/215/345/GCA_965215345.1_odCinKuek1.Spirochaetia_1.1/GCA_965215345.1_odCinKuek1.Spirochaetia_1.1_genomic.fna.gz
+1f7f70b7f436f68674d8b4318e0e7ab5799713553d2a38a85893f3ffa1f51bec	1876027	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/938/091/905/GCA_938091905.1_S3_Bin_METABAT_180_1/GCA_938091905.1_S3_Bin_METABAT_180_1_genomic.fna.gz
+331fcfe296616c85a51c06da8d69b7a2ccdde23b59026680a2199627c3d0f42a	819884	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/972/865/GCA_003972865.1_ASM397286v1/GCA_003972865.1_ASM397286v1_genomic.fna.gz
+9702a3ff16c985af81405cd094619e968f7f8914a20a1c6eae0136f84ca841f6	1390496	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/451/045/GCA_022451045.1_ASM2245104v1/GCA_022451045.1_ASM2245104v1_genomic.fna.gz
+c9fc5d05a7c45092c3576066108011f66ecf2ea358a1f24147326264474c8485	1097895	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/693/325/GCA_002693325.1_ASM269332v1/GCA_002693325.1_ASM269332v1_genomic.fna.gz
+910193cc18a428f3a4d7f3e274c48ae9ad0500ec1bc6a6f8c393d68361778ef8	1963448	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/965/243/025/GCA_965243025.1_odIrcRamo1.Latescibacterota_2.1/GCA_965243025.1_odIrcRamo1.Latescibacterota_2.1_genomic.fna.gz
+cba4d83d27436c809ecd0968c30ea598cf4136aec4969425e7769dfacc1f4589	2053275	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/965/206/595/GCA_965206595.1_odGeoPhle1.Latescibacterota_5.1/GCA_965206595.1_odGeoPhle1.Latescibacterota_5.1_genomic.fna.gz
+80ca804c40c4ee755360a8fdbe638f513a08e3fb1125dbd732fb86801d1c940c	771963	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/722/645/GCA_002722645.1_ASM272264v1/GCA_002722645.1_ASM272264v1_genomic.fna.gz

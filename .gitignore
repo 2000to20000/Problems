@@ -1,0 +1,21 @@
+# Raw mass-spectrometry and identification files
+*.raw
+*.mzML
+*.mzML.gz
+*.mgf
+*.mgf.gz
+*.mzid
+*.mzid.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+
+# Temporary outputs
+*.tmp
+*.temp
+tmp/
