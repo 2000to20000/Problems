@@ -1,24 +1,22 @@
 # Evidence for site-specific iodination of tryptophan and phenylalanine in bacterial proteins
 
-Status: Partial result · Domain: Biology · Source: Genome Gazing Conjecture #136
-
 Computational contribution to [Conjecture 136](https://conjectures.claude.com/genome-gazing/136) · 17 December 2026 · [Conjecture text and data references, version 3](https://conjectures.claude.com/data/c/136/v3/page.json)
 
 ## Summary
 
 **The spectra strongly support site-specific iodination in bacterial protein samples. Whether living bacteria produced the modification remains open.** In six cultures of *Cellulophaga baltica* strain 18, we localized the modification to tryptophan 91 (W91) of the sugar-binding protein SusD, distinguishing it from W97 in the same peptide. In seawater, eight spectra from six depths support modification of the first phenylalanine in `GFVGNDNFLTTGR`. We could not establish a second phenylalanine site.
 
-Three findings narrow the possible explanations. First, searches that allowed an arbitrary mass shift on any residue ranked both proposed peptide sequences first and recovered the mass expected for iodine replacing hydrogen. Second, the culture signal persists in samples with strong evidence against routine iodoacetamide treatment, making that reagent an unlikely explanation for **all** observations. Third, the modified SusD gene lies near a vanadium-dependent haloperoxidase gene, and peptides specific to that enzyme occur in all six cultures. Two nearby members of a second candidate protein family were also detected.
+Three findings narrow the possible explanations. First, searches of the selected spectra allowing a single shift between −300 and +300 Da on any residue ranked both proposed peptide sequences first and recovered the mass expected for iodine replacing hydrogen. Second, the culture signal persists in samples with strong evidence against routine iodoacetamide treatment, making that reagent an unlikely explanation for **all** observations. Third, the gene encoding the modified SusD lies near a vanadium-dependent haloperoxidase gene, and peptides specific to that enzyme occur in all six cultures. Two nearby members of a second candidate protein family were also detected.
 
 These results identify a specific protein, residue and candidate mechanism for experimental testing. They do not distinguish modification on a living cell from chemistry in the medium or during handling. A chemically favored site can look selective even without an enzyme that recognizes the protein.
 
 ## 1. Locating the modification in *Cellulophaga* SusD
 
-We analyzed **274,231 tandem mass spectra** from three control and three phage-infected cultures in [PXD010000](https://www.ebi.ac.uk/pride/archive/projects/PXD010000). Two complementary approaches proved important: searching predicted peptide sequences and looking directly for a fragment characteristic of iodinated tryptophan.
+We analyzed **274,231 tandem mass spectra** from three control and three phage-infected cultures in the [PXD010000 benchmark collection](https://www.ebi.ac.uk/pride/archive/projects/PXD010000) (Lee et al., 2022). Two complementary approaches proved important: searching predicted peptide sequences and looking directly for a fragment characteristic of iodinated tryptophan.
 
 ### From a diagnostic fragment to a unique protein
 
-A panel of 195 tryptic peptides from 13 SusD/RagB proteins yielded 70 unmodified matches, 52 corroborated by deposited MS-GF+ identifications, but no convincing iodinated match. Expanding to 7,003 peptides, including semi-tryptic products, yielded 18 apparent iodine-containing matches. None had the diagnostic ion; all had competing identifications. The limiting factor was protein coverage: **the target protein was absent from the 13-protein panel**. RefSeq lists 28 SusD/RagB proteins in this strain. [Targeted screens and controls](audit_inputs/verify-136/audit_summary_all6.tsv)
+A panel of 195 tryptic peptides from 13 SusD/RagB proteins yielded 70 unmodified matches, 52 corroborated by deposited MS-GF+ identifications (Kim & Pevzner, 2014), but no convincing iodinated match. Expanding to 7,003 peptides, including semi-tryptic products, yielded 18 apparent iodine-containing matches. None had the diagnostic ion; all had competing identifications. The limiting factor was protein coverage: **the target protein was absent from the 13-protein panel**. RefSeq lists 28 SusD/RagB proteins in this strain. [Targeted screens and controls](audit_inputs/verify-136/audit_summary_all6.tsv)
 
 Across all spectra, the iodotryptophan immonium ion at m/z 284.98832 appeared within ±15 ppm in 260 scans, reaching at least 5% of the strongest peak in 68 and at least 20% in 19. Three precursor masses recurred in all six runs: approximately 1387.444, 1388.427 and 1444.362 Da. Reading the fragment series of the first two identified `GTDWGDNGVWR`, a fully tryptic sequence found only once in the 3,921-protein [strain 18 reference](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000468615.2/). It spans residues 88–98 of [SusD WP_029444996.1](https://www.ncbi.nlm.nih.gov/protein/WP_029444996.1), locus `M666_RS02775`. [Marker scans](audit_inputs/verify-136/immonium_all6.tsv) · [Extracted peaks](audit_inputs/verify-136/identify284/target_peaks.tsv)
 
@@ -56,21 +54,23 @@ A larger apparent native peak at 26–27 minutes likely includes interference. `
 
 ### Is iodoacetamide necessary to explain the signal?
 
-The [PXD010000 methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC9361346/) describe reduction and digestion without listing iodoacetamide (IAA). A [15-peptide cysteine panel](results136/cys_archive.tsv) yielded 23 strict unmodified matches, including 21 for `HYAHVDCPGHADYVK` across all six runs. Both strict carbamidomethyl (CAM) candidates had a competing deposited identification, `NEEMETASRPFDATR`. No propionamide candidate passed. In the full proteome search, requiring ≥10 matched ions yielded **149 free-Cys scans versus one CAM candidate**. None of that candidate's 12 matched ions contained the cysteine.
+Bagwan et al. (2018, preprint) reported tryptophan iodination in a mammalian proteome and proposed the cysteine-alkylating reagent iodoacetamide (IAA) as the probable iodine source. This motivates testing for evidence of alkylation in the bacterial samples. The [benchmark methods, §2.1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9361346/) describe reduction and digestion without listing IAA, but do not document reagent use for each of the six runs.
+
+A [15-peptide cysteine panel](results136/cys_archive.tsv) yielded 23 strict unmodified matches, including 21 for `HYAHVDCPGHADYVK` across all six runs. Both strict carbamidomethyl (CAM) candidates had a competing deposited identification, `NEEMETASRPFDATR`. No propionamide candidate passed. In the full proteome search, requiring ≥10 matched ions yielded **149 free-Cys scans versus one CAM candidate**. None of that candidate's 12 matched ions contained the cysteine.
 
 This argues strongly against routine IAA treatment of these cultures. It does not rule out other sources of reactive iodine. The distinction matters because both the independent laboratory and the seawater study explicitly describe IAA use.
 
 ### Evidence across laboratories and species
 
-* **[PXD066074 / MSV000098485](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?accession=MSV000098485), second laboratory.** In one T300 control run, the targeted search found three primary matches at 179.3–180.3 minutes (+0.4 to +1.8 ppm, marker 45–48%) and one deamidated candidate at 186.1 minutes (marker 58%). The primary apex was 18.9 times the local native-mass signal. A possible native match at 121.4 minutes had eight matched ions and warrants reinspection. The [published supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC13288928.1/msystems.00012-26-s0002.docx) specifies 30 mM IAA. This supports recurrence under a different preparation, not a quantitative occupancy estimate or an IAA-free replication.
-* **[PXD005440](https://www.ebi.ac.uk/pride/archive/projects/PXD005440), strains H18/H38.** Three identification files listed variable methionine oxidation but no CAM or propionamide. In two T240 peak lists, two to three precursors per file approached m/z 694.729, but each gave at most four weak backbone matches and no diagnostic marker. This is inconclusive. The strain 38 reference lacks the exact peptide, and database search settings alone do not document reagent use.
-* **[PXD053874](https://www.ebi.ac.uk/pride/archive/projects/PXD053874), *C. lytica*.** None of 21 surveyed SusD/RagB sequences contained `GTDWGDNGVWR` or even `GTDW`. We did not search the raw files for this target. The sequence screen does not exclude more distant homologs.
+* **[PXD066074 / MSV000098485](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?accession=MSV000098485), second laboratory (Stai et al., 2026).** In one T300 control run, our targeted search found three primary matches at 179.3–180.3 minutes (+0.4 to +1.8 ppm, marker 45–48%) and one deamidated candidate at 186.1 minutes (marker 58%). The primary apex was 18.9 times the local native-mass signal. A possible native match at 121.4 minutes had eight matched ions and warrants reinspection. The [published supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC13288928.1/msystems.00012-26-s0002.docx) specifies 30 mM IAA. This supports recurrence under a different preparation, not a quantitative occupancy estimate or an IAA-free replication.
+* **[PXD005440](https://www.ebi.ac.uk/pride/archive/projects/PXD005440), strains H18/H38 (Howard-Varona et al., 2018).** Three identification files listed variable methionine oxidation but no CAM or propionamide. In two T240 peak lists, two to three precursors per file approached m/z 694.729, but each gave at most four weak backbone matches and no diagnostic marker. This is inconclusive. The strain 38 reference lacks the exact peptide, and database search settings alone do not document reagent use.
+* **[PXD053874](https://www.ebi.ac.uk/pride/archive/projects/PXD053874), *C. lytica* (Gavriilidou et al., 2025).** None of 21 surveyed SusD/RagB sequences contained `GTDWGDNGVWR` or even `GTDW`. We did not search the raw files for this target. The sequence screen does not exclude more distant homologs.
 
 The first two comparisons are supported by [retained numerical summaries](audit_inputs/verify-136/report_1_3_4.md), not by locally retained scan-level files. The second-laboratory mzML could not be retrieved again from MassIVE. We therefore give these comparisons less weight than the six fully reproducible culture runs.
 
 ## 3. Phenylalanine and tryptophan in seawater
 
-We searched **all ten Clio peak lists** from [PXD018067](https://www.ebi.ac.uk/pride/archive/projects/PXD018067) against 34,665 proteins predicted from the [nine named GenBank assemblies](public136/genomes.tsv). The [Clio methods](https://doi.org/10.36227/techrxiv.12921530) specify IAA. We detected CAM on 17 distinct single-cysteine sequences versus one free-Cys sequence after collapsing I/L equivalents. `HYAHVDCPGHADYVK` was CAM-positive here but unmodified in culture. This provides a direct preparation contrast; CAM itself is not iodination. [Controls](results136/sea_cys.tsv)
+We searched **all ten Clio peak lists** from [PXD018067](https://www.ebi.ac.uk/pride/archive/projects/PXD018067) (Breier et al., 2020) against 34,665 proteins predicted from the [nine named GenBank assemblies](public136/genomes.tsv) with Pyrodigal in metagenome mode (Hyatt et al., 2010; Larralde, 2022). The [Clio preprint's methods](https://doi.org/10.36227/techrxiv.12921530) specify IAA. We detected CAM on 17 distinct single-cysteine sequences versus one free-Cys sequence after collapsing I/L equivalents. `HYAHVDCPGHADYVK` was CAM-positive here but unmodified in culture. This provides a direct preparation contrast; CAM itself is not iodination. [Controls](results136/sea_cys.tsv)
 
 Of 171,279 peak-list entries, 162,674 had at least nine peaks, matching the conjecture's denominator. These represent 160,303 distinct run/scan keys because some scans have multiple charge hypotheses. At ±10 ppm we recovered **35 W-marker entries**, as reported, and 25 F-marker entries representing 20 distinct F scans. At ±15 ppm the counts were 36 and 27. These retrospective filters reproduce compatible counts without establishing the original scoring rules. [Denominators](results136/denominators.tsv)
 
@@ -95,11 +95,17 @@ Searching for [repeated mass gaps](results136/steps.tsv) without a sequence data
 
 ## 4. Candidate enzymes and structural selectivity
 
+### What was already known
+
+Fournier et al. (2014) showed that two vanadium-dependent haloperoxidases (VHPOs) from the marine flavobacterium *Zobellia galactanivorans* specifically oxidize iodide. In the iodine-accumulating bacterium *Arenibacter* sp. C-21, Ito et al. (2016) reported both SusD-family proteins and iodoperoxidase homologs. A subsequent grant report described iodine bound to a **tyrosine in a VHPO-like protein** in that strain (Amachi, 2020). These findings establish relevant precedents, but none identifies SusD tryptophan as a substrate.
+
+[Conjecture 136](https://conjectures.claude.com/genome-gazing/136) already proposes the VHPO family as a possible source of iodine chemistry. Our contribution is the link between a particular *C. baltica* VHPO and the W91-bearing SusD through conserved gene spacing and protein detection in the same cultures.
+
 ### A conserved gene neighborhood with protein-level support
 
-The 529-residue SusD protein lies in a [carbohydrate-utilization neighborhood](audit_inputs/verify-136/seq4/neighborhood_WP_029444996.tsv) with a SusC transporter, a LacI-family regulator and carbohydrate-processing enzymes. Among 28 annotated SusD/RagB proteins, only the W91 carrier lies within five coding sequences of the strain's sole annotated vanadium-dependent haloperoxidase (VHPO), [WP_029444998.1](https://www.ncbi.nlm.nih.gov/protein/WP_029444998.1). One GyrI-like gene separates the two. VHPO sits on the opposite strand from SusD, arguing against a shared operon.
+The 529-residue SusD protein lies in a [carbohydrate-utilization neighborhood](audit_inputs/verify-136/seq4/neighborhood_WP_029444996.tsv) with a SusC transporter, a LacI-family regulator and carbohydrate-processing enzymes. Among 28 annotated SusD/RagB proteins, only the W91 carrier lies within five coding sequences of the strain's sole annotated VHPO, [WP_029444998.1](https://www.ncbi.nlm.nih.gov/protein/WP_029444998.1). One GyrI-like gene separates the two. VHPO sits on the opposite strand from SusD, arguing against a shared operon.
 
-Protein names alone do not capture the second candidate family. [PF07593](https://www.ebi.ac.uk/interpro/entry/pfam/PF07593/) profile searches at Pfam gathering thresholds found nine strain 18 proteins. These include `WP_029445532.1` near a different SusD and two VCBS repeat proteins, `WP_029444999.1` and `WP_029445000.1`, at positions +3 and +4 relative to the W91 carrier. The latter two are on the VHPO strand, just outside the conjecture's two-gene cutoff for binding proteins. [Domain scores](results136/domains.tsv)
+Protein names alone do not capture the second candidate family. We searched the [PF07593](https://www.ebi.ac.uk/interpro/entry/pfam/PF07593/) profile at Pfam gathering thresholds using HMMER through PyHMMER (Mistry et al., 2021; Eddy, 2011; Larralde & Zeller, 2023). Nine strain 18 proteins matched, including `WP_029445532.1` near a different SusD and two VCBS repeat proteins, `WP_029444999.1` and `WP_029445000.1`, at positions +3 and +4 relative to the W91 carrier. The latter two are on the VHPO strand, just outside the conjecture's two-gene cutoff for binding proteins. [Domain scores](results136/domains.tsv)
 
 Across the six cultures we detected nine distinct [VHPO-specific peptides](results136/expression.tsv) with ≥10 matched ions, including `FTVDTDDATR` in every run. The two neighboring PF07593 proteins had four and five distinct protein-specific peptides. The candidates were expressed under the conditions in which we detected modified SusD. Co-detection does not establish enzymatic activity or physical interaction.
 
@@ -107,9 +113,9 @@ We examined [14 RefSeq assemblies](results136/strains.tsv) for a natural compari
 
 ### W91 is more exposed than W97, although both approach the sugar
 
-We superposed the strain 18 [AlphaFold model A0A1G7GZQ1](https://alphafold.ebi.ac.uk/entry/A0A1G7GZQ1) onto both SusD copies in [3CK8](https://www.rcsb.org/structure/3CK8) using TM-align. We measured distances from the transformed indole rings to β-cyclodextrin specifically, excluding non-sugar molecules such as ethylene glycol. The full-length fits align 435–436 Cα atoms at 2.45–2.52 Å RMSD. **W91 lies 2.77–3.08 Å from the transferred sugar and W97 lies 4.65–4.79 Å away.** Both stay within 6 Å on restricted fits. These are modeled distances, not measured contacts in a *Cellulophaga* complex. [Fit sensitivity](results136/fits.tsv)
+We used TM-align (Zhang & Skolnick, 2005) to superpose the strain 18 [AlphaFold model A0A1G7GZQ1](https://alphafold.ebi.ac.uk/entry/A0A1G7GZQ1) (Jumper et al., 2021; Varadi et al., 2024) onto both SusD copies in [3CK8](https://www.rcsb.org/structure/3CK8) (Koropatkin et al., 2008). We measured distances from the transformed indole rings to β-cyclodextrin specifically, excluding non-sugar molecules such as ethylene glycol. The full-length fits align 435–436 Cα atoms at 2.45–2.52 Å RMSD. **W91 lies 2.77–3.08 Å from the transferred sugar and W97 lies 4.65–4.79 Å away.** Both stay within 6 Å on restricted fits. These are modeled distances, not measured contacts in a *Cellulophaga* complex. [Fit sensitivity](results136/fits.tsv)
 
-The W91 and W97 Cα atoms are only 7.63 Å apart, but their modeled rings expose approximately 23 and 2 Å² to solvent, respectively. W97 is an excellent control for locating the modification within the peptide, but a poor control for chemical accessibility. W303 exposes ~80 Å² and also approaches the transferred sugar. Its fully tryptic peptide is 48 residues long, outside the standard search ranges, making it an informative future control.
+The W91 and W97 Cα atoms are only 7.63 Å apart, but their modeled rings expose approximately 23 and 2 Å² to solvent, respectively, by the method of Shrake & Rupley (1973). W97 is an excellent control for locating the modification within the peptide, but a poor control for chemical accessibility. W303 exposes ~80 Å² and also approaches the transferred sugar. Its fully tryptic peptide is 48 residues long, outside the standard search ranges, making it an informative future control.
 
 ## 5. A possible metal-associated form of the culture peptide
 
@@ -121,7 +127,7 @@ The central 482.461 peak is too intense for a simple nickel isotope series. Its 
 
 ## 6. What would settle the conjecture?
 
-**The central uncertainty is when the modification formed.** A binding pocket can favor one aromatic ring over another, and a [haloperoxidase can generate diffusible reactive halogen](https://journals.asm.org/doi/10.1128/msystems.00780-21). Direct enzymatic modification, chemistry in the culture medium and reactions during sample handling could leave identical final peptides. The spectra do not establish a physiological benefit, a particular ring position or a requirement for iodine.
+**The central uncertainty is when the modification formed.** A binding pocket can favor one aromatic ring over another, and a haloperoxidase can generate diffusible reactive halogen (Baumgartner & McKinnie, 2021). Direct enzymatic modification, chemistry in the culture medium and reactions during sample handling could leave identical final peptides. The spectra do not establish a physiological benefit, a particular ring position or a requirement for iodine.
 
 The highest-value remaining computational work is to compare exact scan lists with the conjecture's authors, reassess the possible native spectrum from the second laboratory, and seek an F-site replication without IAA. The additional seawater, soil and bog cohorts, the horse-cartilage comparison and the full cross-species structural and phylogenetic tests were outside this analysis. They could clarify prevalence and replication. Counting repeated scans or contrasting unmatched preparation protocols cannot by itself establish timing.
 
@@ -132,3 +138,35 @@ Separately compare iodide availability and the presence, loss and restoration of
 ## Data and reproducibility
 
 The [reproduction guide](REPRODUCE-136.md) links the analysis scripts, input manifests and search criteria. Integrity checks covered all 113 archived entries, 13 recorded script/table hashes, the six downloaded culture files, the strain 18 protein and annotation references, and the scoring flags for 443,440 targeted-search rows. The marker, peptide and open-mass searches reuse the same spectra; their agreement tests the assignments, not independent biological replication.
+
+## References
+
+### Prior observations and interpretation
+
+* Fournier JB et al. (2014). [The vanadium iodoperoxidase from the marine Flavobacteriaceae species *Zobellia galactanivorans* reveals novel molecular and evolutionary features of halide specificity in the vanadium haloperoxidase enzyme family](https://doi.org/10.1128/AEM.02430-14). *Applied and Environmental Microbiology*.
+* Ito K et al. (2016). [Draft genome sequence of *Arenibacter* sp. strain C-21, an iodine-accumulating bacterium isolated from surface marine sediment](https://doi.org/10.1128/genomeA.01155-16). *Genome Announcements*.
+* Amachi S (2020). [A comprehensive study on iodine-metabolizing bacteria: Exploring the origin of thyroid hormones](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-17H03788/). KAKENHI 17H03788, final research report.
+* Bagwan N et al. (2018). [Comprehensive quantification of the modified proteome reveals oxidative heart damage in mitochondrial heteroplasmy](https://doi.org/10.1101/296392). *bioRxiv* preprint, Fig. 2E and accompanying text.
+* Baumgartner JT & McKinnie SMK (2021). [Investigating the role of vanadium-dependent haloperoxidase enzymology in microbial secondary metabolism and chemical ecology](https://doi.org/10.1128/msystems.00780-21). *mSystems*.
+
+### Experimental data and reference structure
+
+* Lee JY et al. (2022). [Uncovering hidden members and functions of the soil microbiome using de novo metaproteomics](https://doi.org/10.1021/acs.jproteome.2c00334). *Journal of Proteome Research*. Training collection: PXD010000.
+* Stai AJ et al. (2026). [Detection and characterization of protein methylation in bacteriophages and their host, *Cellulophaga baltica*, during infection](https://doi.org/10.1128/msystems.00012-26). *mSystems*. PXD066074 / MSV000098485.
+* Howard-Varona C et al. (2018). [Multiple mechanisms drive phage infection efficiency in nearly identical hosts](https://doi.org/10.1038/s41396-018-0099-8). *The ISME Journal*. PXD005440.
+* Gavriilidou A et al. (2025). [*Pseudosulfitobacter pseudonitzschiae* hitchhikes on gliding colonies of *Cellulophaga lytica*](https://doi.org/10.1093/ismeco/ycaf118). *ISME Communications*. PXD053874.
+* Breier JA et al. (2020). [Revealing ocean-scale biochemical structure with a deep-diving vertical profiling autonomous vehicle](https://doi.org/10.1126/scirobotics.abc7104). *Science Robotics*. PXD018067.
+* Koropatkin NM et al. (2008). [Starch catabolism by a prominent human gut symbiont is directed by the recognition of amylose helices](https://doi.org/10.1016/j.str.2008.03.017). *Structure*. PDB 3CK8.
+
+### Computational methods and resources
+
+* Kim S & Pevzner PA (2014). [MS-GF+ makes progress towards a universal database search tool for proteomics](https://doi.org/10.1038/ncomms6277). *Nature Communications*. Used for the deposited identifications, not our open-mass scoring.
+* Hyatt D et al. (2010). [Prodigal: prokaryotic gene recognition and translation initiation site identification](https://doi.org/10.1186/1471-2105-11-119). *BMC Bioinformatics*.
+* Larralde M (2022). [Pyrodigal: Python bindings and interface to Prodigal, an efficient method for gene prediction in prokaryotes](https://doi.org/10.21105/joss.04296). *Journal of Open Source Software*.
+* Mistry J et al. (2021). [Pfam: The protein families database in 2021](https://doi.org/10.1093/nar/gkaa913). *Nucleic Acids Research*.
+* Eddy SR (2011). [Accelerated profile HMM searches](https://doi.org/10.1371/journal.pcbi.1002195). *PLoS Computational Biology*.
+* Larralde M & Zeller G (2023). [PyHMMER: a Python library binding to HMMER for efficient sequence analysis](https://doi.org/10.1093/bioinformatics/btad214). *Bioinformatics*.
+* Zhang Y & Skolnick J (2005). [TM-align: a protein structure alignment algorithm based on the TM-score](https://doi.org/10.1093/nar/gki524). *Nucleic Acids Research*.
+* Jumper J et al. (2021). [Highly accurate protein structure prediction with AlphaFold](https://doi.org/10.1038/s41586-021-03819-2). *Nature*.
+* Varadi M et al. (2024). [AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences](https://doi.org/10.1093/nar/gkad1011). *Nucleic Acids Research*.
+* Shrake A & Rupley JA (1973). [Environment and exposure to solvent of protein atoms. Lysozyme and insulin](https://doi.org/10.1016/0022-2836(73)90011-9). *Journal of Molecular Biology*.
