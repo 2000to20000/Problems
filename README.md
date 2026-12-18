@@ -1,6 +1,6 @@
 # Problems
 
-My work is focused mostly on biology and spectroscopy, with occasional mathematics.
+My work is focused mostly on biology and spectroscopy, occasional mathematics.
 
 Each problem is a folder under `problems/<domain>/<slug>/`. `README.md` is a short landing page. `REPORT.md` denotes a full write-up. Supporting files sit beside them. A row under Solved means the stated question is closed. A row under Partial Results means it is not.
 
