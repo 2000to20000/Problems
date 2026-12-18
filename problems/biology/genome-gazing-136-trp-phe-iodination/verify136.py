@@ -86,7 +86,7 @@ assert f[['iF','GF_b2','GF_a2']].notna().all().all()
 assert table(out/'open.tsv').groupby('group',sort=False).hits.max().tolist()==[69,90]
 assert len(table(out/'strains.tsv').query('exact==1'))==6
 assert (table(out/'fits.tsv')[['W91_A','W97_A']]<6).all().all()
-for report in ['README.md','REPRODUCE-136.md']:
+for report in ['REPORT.md','REPRODUCE-136.md']:
     for link in re.findall(r'\]\(([^)]+)\)',Path(report).read_text(encoding='utf8')):
         if not link.startswith('https://'):assert Path(link).exists(),link
 print('Checks passed: scan identities, ion subsets, denominators, carrier genomes, distances and local links.')

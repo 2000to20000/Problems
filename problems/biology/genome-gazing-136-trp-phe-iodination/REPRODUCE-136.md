@@ -1,6 +1,6 @@
 # Reproducing the computational contribution to Conjecture 136
 
-Read the [research contribution](README.md) first. To reproduce the principal analyses, use a clean directory with `conjecture-136-artifacts.zip`, the `*136.py` scripts and both Markdown documents named in `verify136.py`, or inspect `results136/` directly. The ZIP provides the targeted screens, extracted spectra, reference sequences and structural models. Its intermediate working notes are retained for provenance; use the linked contribution for final interpretations. The outputs are tab-delimited; one row can represent one hypothesis about a scan rather than one observation.
+Read the [research contribution](REPORT.md) first. To reproduce the principal analyses, use a clean directory with `conjecture-136-artifacts.zip`, the `*136.py` scripts and both Markdown documents named in `verify136.py`, or inspect `results136/` directly. The ZIP provides the targeted screens, extracted spectra, reference sequences and structural models. Its intermediate working notes are retained for provenance; use the linked contribution for final interpretations. The outputs are tab-delimited; one row can represent one hypothesis about a scan rather than one observation.
 
 ## Inputs and execution
 

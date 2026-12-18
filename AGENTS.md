@@ -8,7 +8,8 @@ Put each problem at `problems/<domain>/<stable-slug>/`. One folder per question.
 
 A complete folder is self-contained:
 
-- `README.md` — what the data establish and what is still open. Keep the open part visible.
+- `README.md` — short landing page: status, source, key contributions, quick verification commands, and contents. Link the full write-up and the reproduction note from here.
+- `REPORT.md` — the full technical write-up. State what the data establish and what is still open. Keep the open part visible.
 - A reproduction note (`REPRODUCE.md`, or the name the packet already uses) that says how to rerun the calculations from the files in the folder and from the public archives they cite.
 - The scripts and derived tables the write-up links, at those paths. Do not add an empty `scripts/` or `data/` directory when the packet already has its own layout.
 
