@@ -1,14 +1,12 @@
 # Evidence for a spermidine–malate chain at the C terminus of YgiB
 
-Status: Partial result · Domain: Biology · Source: Genome Gazing Conjecture #163
-
 **Research contribution to [Genome Gazing Conjecture 163](https://conjectures.claude.com/genome-gazing/163)** · 17 December 2026
 
 ## 1. What the public data establish
 
 **YgiB carries a substantial C-terminal modification. Its fragments favor a chain containing spermidine and a linker with the composition of malic acid. Whether YgiC makes or attaches that chain remains open.**
 
-Conjecture 163 proposes that bacterial YgiC/YjfC-type ligases modify the tails of proteins encoded by neighboring genes. It reports extra masses of 856.62 and 1,099.78 Da and proposes alternating spermidines and unidentified diacids. We asked three questions: Where is the added mass? What chemical units account for it? Can we identify the enzyme from the available data?
+Conjecture 163 [1] proposes that bacterial YgiC/YjfC-type ligases modify the tails of proteins encoded by neighboring genes. It reports extra masses of 856.62 and 1,099.78 Da and proposes alternating spermidines and unidentified diacids. We asked three questions: Where is the added mass? What chemical units account for it? Can we identify the enzyme from the available data?
 
 ### Principal findings
 
@@ -27,7 +25,7 @@ This work provides a testable chemical assignment and strengthens the case for a
 
 ### A long peptide anchors the assignment to YgiB
 
-In [MSV000091610](https://massive.ucsd.edu/ProteoSAFe/QueryMSV?id=MSV000091610), we searched for the 38- and 44-residue C-terminal peptides of *E. coli* YgiB. The 38-mer corresponds to residues 186–223 of the [K-12 reference P0ADT2](https://www.uniprot.org/uniprotkb/P0ADT2/entry):
+We searched the spectra acquired by Kline et al. [2] in [MSV000091610](https://massive.ucsd.edu/ProteoSAFe/QueryMSV?id=MSV000091610) for the 38- and 44-residue C-terminal peptides of *E. coli* YgiB. We extracted the target scans with ThermoRawFileParser [3]. The 38-mer corresponds to residues 186–223 of the [K-12 reference P0ADT2](https://www.uniprot.org/uniprotkb/P0ADT2/entry) [4]:
 
 `PKPATTTTVTRGGFGESVAKQSTMQRSATGTSSRSMGG`
 
@@ -39,7 +37,7 @@ At ±6 ppm, counting each sequence position once per ion series, scans 720 and 7
 
 ### A short peptide locates the addition on the final glycine
 
-The fully tryptic tail **SMGG** weighs 350.126005 Da. In *K. pneumoniae* DSM 30104, run `BBM_441_P110_31_MIA_004`, scan **794** selected m/z 363.483269 at 4+. Two complementary breaks reconstruct the added mass without using the selected precursor mass:
+The fully tryptic tail **SMGG** weighs 350.126005 Da. In the independent tryptic study by Abele et al. [5], *K. pneumoniae* DSM 30104 run `BBM_441_P110_31_MIA_004`, scan **794** selected m/z 363.483269 at 4+. Two complementary breaks reconstruct the added mass without using the selected precursor mass:
 
 - **SM | GG:** b2⁺ 219.079849 and y2³⁺ 411.618622 give **+1,099.780604 Da**.
 - **SMG | G:** b3⁺ 276.101593 and y1³⁺ 392.611481 give **+1,099.780924 Da**.
@@ -48,11 +46,11 @@ For each break, add the b-ion m/z to three times the y-ion m/z, then subtract fo
 
 ## 3. Testing the assignment across strains and chain lengths
 
-The [Abele et al. dataset, MSV000096603](https://massive.ucsd.edu/ProteoSAFe/QueryMSV?id=MSV000096603), provides different acquisition gradients for the same strains. Here **SPD means samples per day**, not spermidine. We used the deposited sample metadata to match *E. cloacae* DSM 30054, *E. fergusonii* DSM 13698, *Salmonella enterica* DSM 9386 and *K. pneumoniae* DSM 30104 across gradients. Repeated acquisitions are not necessarily independent cultures.
+The [Abele et al. dataset, MSV000096603](https://massive.ucsd.edu/ProteoSAFe/QueryMSV?id=MSV000096603) [5] provides different acquisition gradients for the same strains. Here **SPD means samples per day**, not spermidine. We used the deposited sample metadata to match *E. cloacae* DSM 30054, *E. fergusonii* DSM 13698, *Salmonella enterica* DSM 9386 and *K. pneumoniae* DSM 30104 across gradients. Repeated acquisitions are not necessarily independent cultures.
 
 ### Sequence specificity and background
 
-We searched the four reference proteomes for zero-missed-cleavage tryptic peptides, retaining K/R at cleavage sites except before P. Under the same fixed terminal mass addition, standard residues and ±10 ppm precursor tolerance, each proteome had just one compatible peptide: the terminal SMGG of its DUF1190 protein. In the strain order above, the accessions are `WP_013098745.1`, `WP_000831540.1`, `WP_000831527.1` and `WP_002916849.1`. This does not exclude unexpected processing, alternative modifications, incomplete annotations or co-isolation.
+We searched four NCBI RefSeq proteomes [6] for fully tryptic peptides with no missed cleavages, cutting after K/R except before P. With the same fixed terminal mass addition, standard residues and ±10 ppm precursor tolerance, each proteome had just one compatible peptide: the terminal SMGG of its DUF1190 protein. Section 8 lists the exact assemblies and protein accessions. This does not exclude unexpected processing, alternative modifications, incomplete annotations or co-isolation.
 
 **80 SPD.** All four strains had early SMGG +1,099.78 precursor matches near 1.3–1.6 min. Modified y2³⁺ appeared in *E. cloacae* scan 847, *E. fergusonii* 713 and *S. enterica* 712. Scan 847 also contained a modified y1³⁺ candidate at 392.608765. These sparse spectra alone did not establish the structure. At ±15 ppm, m/z 267.113 and 363.180 appeared in 508 and 255 of 15,126 *E. cloacae* MS2 spectra, respectively. We excluded these nonspecific peaks as evidence.
 
@@ -77,7 +75,7 @@ With ordinary spermidine fixed, replacing one malate with succinate, fumarate, g
 
 ### What the long *E. coli* spectra can and cannot show
 
-Both FAIMS scans contain an 8+ product near m/z 584.9437 consistent with loss of one repeat, with six and five consecutive isotopic peaks. A further water loss gives m/z 582.6924. A candidate chain fragment near 438.3237 matches doubly protonated S + 3R in both scans, but only the first shows its next isotope. It cannot be the complement of the 8+ product: the masses do not balance and 8+ plus 2+ exceeds the 9+ precursor charge.
+Both FAIMS scans from the Kline et al. dataset [2] contain an 8+ product near m/z 584.9437 consistent with loss of one repeat, with six and five consecutive isotopic peaks. A further water loss gives m/z 582.6924. A candidate chain fragment near 438.3237 matches doubly protonated S + 3R in both scans, but only the first shows its next isotope. It cannot be the complement of the 8+ product: the masses do not balance and 8+ plus 2+ exceeds the 9+ precursor charge.
 
 Neither scan showed a convincing series of two to four successive repeat losses. The HCD 33 acquisition starts at m/z 400, excluding the free amine and many candidate linker products. Loss of two waters was stronger than the intact precursor signal in both spectra, but the peptide itself has eight threonines and six serines. Dehydration cannot distinguish the proposed structures.
 
@@ -85,7 +83,7 @@ The full form dominated the sampled MS1 signal. In scans 580–870, 16 and 10 sc
 
 ## 5. Testing the repeat chemistry with complementary fragments
 
-The decisive comparison comes from two adjacent spectra of *E. cloacae*, `BBM_429_P110_31_MIA_009`. The 2+ precursors at **604.379972** (scan 780) and **725.959456** (781) differ by **243.158968 Da** after charge correction. They allow us to ask whether the same break leaves the same peptide-side mass while the detached chain gains one repeat.
+The key comparison comes from two adjacent *E. cloacae* spectra in the 14-SPD run `BBM_429_P110_31_MIA_009` [5]. The 2+ precursors at **604.379972** (scan 780) and **725.959456** (781) differ by **243.158968 Da** after charge correction. They allow us to ask whether the same break leaves the same peptide-side mass while the detached chain gains one repeat.
 
 ### Two predicted breaks
 
@@ -108,11 +106,11 @@ We also shifted the internal mass division by 0.05–35 Da in both directions wh
 
 ### Gene neighborhoods and terminal sequence
 
-We started with DUF1190 proteins rather than selecting proteins for the GG[FYW]G motif. In UniProt release 2026_04, 1,491 of 1,797 single-proteome DUF1190 entries had a candidate ligase nearby: PF03738, 300–520 residues, no PF05257. We used a shared locus-tag prefix and a numerical difference of 1 or 5 to accommodate common numbering conventions. These are proxies for gene order, not verified coordinates. No PF03738 + PF05257 control met the same proximity rule. The control family was less abundant.
+We selected DUF1190 proteins by Pfam annotation (PF06693), not by the GG[FYW]G motif. In UniProt release 2026_04 [4, 7], 1,491 of 1,797 single-proteome DUF1190 entries had a candidate ligase nearby: PF03738, 300–520 residues, no PF05257. We used a shared locus-tag prefix and a numerical difference of 1 or 5 to accommodate common numbering conventions. These are proxies for gene order, not verified coordinates. No PF03738 + PF05257 control met the same proximity rule. The control family was less abundant.
 
 Among the 1,491 likely neighbors, **1,462 ended in glycine or serine**. Giving each of 281 genus-name groups equal weight, G/S occurred at 95.3% of final positions versus 56.4% at positions −4 through −12. Even the 191 proteins lacking the exact motif showed 84.0% versus 57.6%. Conversely, all 16 motif-positive proteins in proteomes without a qualifying ligase ended in G/S; six such proteomes contained shorter PF03738 entries. An apparent absence may reflect annotation or filtering.
 
-These results concern the fraction of **DUF1190 proteins** near a ligase. The conjecture’s 56.5% concerns the fraction of **ligases** near any qualifying tail. The denominators and datasets differ.
+These results concern the fraction of **DUF1190 proteins** near a ligase. The conjecture’s 56.5% [1, Fig. 1b] concerns the fraction of **ligases** near any qualifying tail. The denominators and datasets differ.
 
 ### A test of partner specificity
 
@@ -122,11 +120,11 @@ In 83 proteomes containing two distinct nearby pairs, we chose a comparator from
 
 We screened the conjecture’s 13 references and searched PubMed, Europe PMC and the web for YgiB, YgiC, DUF1190, malate, malyl–spermidine and the characteristic masses. We found no direct demonstration of this modification by YgiC and no prior explicit assignment of malate to YgiB in the material examined. Coverage varied by paper, so this is not a priority claim.
 
-[Pederick et al.](https://doi.org/10.1021/acs.biochem.2c00592) showed that YgiC and YjfC ligate spermidine to triglycine. [Liu et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12568646/) reported fungal malyl-Ile-putrescine, but Cp1B couples a diacid to an amino acid and a separate enzyme, Cp1D, installs the polyamine in the characterized pathway. This is an analogy, not evidence of YgiC polymerization. [Published deletion phenotypes](https://pmc.ncbi.nlm.nih.gov/articles/PMC2909361/) concern paired genes. The [PXD023945 sample map](https://ftp.pride.ebi.ac.uk/pride/data/archive/2021/08/PXD023945/Sample_mapping.csv) contains no targeted deletion of either ligase or proposed substrate.
+Pederick et al. [8] showed that YgiC and YjfC ligate spermidine to triglycine. Liu et al. [9, Fig. 2] reported fungal malyl-Ile-putrescine, but Cp1B couples a diacid to an amino acid and a separate enzyme, Cp1D, installs the polyamine in the characterized pathway. This is an analogy, not evidence of YgiC polymerization. Published deletion phenotypes [10] concern paired genes. The [PXD023945 sample map](https://ftp.pride.ebi.ac.uk/pride/data/archive/2021/08/PXD023945/Sample_mapping.csv) [11] contains no targeted deletion of either ligase or proposed substrate.
 
 ## 7. What would resolve the conjecture?
 
-**The evidence supports a modified protein tail more strongly than it supports a specific catalyst.** YgiC might build the chain, attach a preformed chain, add only the first amine, or participate in a pathway in which another enzyme modifies YgiB. These mechanisms can yield the same fragment spectra. The predicted export of YgiB also leaves the timing and cellular location of any encounter unresolved.
+**The evidence supports a modified protein tail more strongly than it supports a specific catalyst.** YgiC might build the chain, attach a preformed chain, add only the first amine, or participate in a pathway in which another enzyme modifies YgiB. These mechanisms can yield the same fragment spectra. The predicted export of YgiB [10] also leaves the timing and cellular location of any encounter unresolved.
 
 ### Decisive observations
 
@@ -136,13 +134,36 @@ We screened the conjecture’s 13 references and searched PubMed, Europe PMC and
 
 **Chemical identity.** Compare material from the isolated conjugate with authentic standards. Chiral analysis is needed for D- versus L-malate; structural analysis is needed to exclude other C₄H₆O₅ linkers such as diglycolic acid and to determine which amine nitrogens are linked. Detecting free malate in a bulk hydrolysate would not establish its origin.
 
-### Data and reproducibility
+### Scope of the evidence
 
-The [conjecture and its bibliography](https://conjectures.claude.com/genome-gazing/163), [FAIMS study](https://massive.ucsd.edu/ProteoSAFe/QueryMSV?id=MSV000091610), [tryptic study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11919601/), [tryptic deposit](https://massive.ucsd.edu/ProteoSAFe/QueryMSV?id=MSV000096603) and [UniProt](https://www.uniprot.org/) are the primary sources. The analysis is targeted, not a replication of the full GTDB or all-strain survey.
+This is a targeted reanalysis, not a replication of the full GTDB or all-strain survey [1]. Kline et al. [2] and Abele et al. [5] generated the spectra. The proposed linker assignment, complementary mass reconstructions and competing-model scores are interpretations of those data in this contribution.
 
 The four complete 80-SPD screens comprise 58,385 MS2 spectra. The first three minutes of four 14-SPD runs, four 38-SPD runs and one *E. coli* reproducibility run contribute 8,006, 6,295 and 2,641 respectively. Together these give **75,327**. The ten-run reanalysis of 32,068 includes the full *E. cloacae* 80-SPD run, already counted above. The four 80-SPD search summaries are in `conjecture-163-artifacts.zip`. Native FAIMS retrieval covered the early scan windows, not complete raw files.
 
-The accompanying `results/` directory contains centroided target spectra, selected precursor envelopes, product-ion matches, chain assignments, family annotations and pairing tests. With Python 3.12, NumPy, requests and lxml, the main offline checks are:
+**Conclusion.** The public spectra favor a terminal spermidine–malate model for YgiB. The identity of the catalyst and the generality of the proposed reaction across the ligase family remain open.
+
+## 8. Computational methods and reproducibility
+
+### Spectra and mass matching
+
+ThermoRawFileParser v2.0.0-dev [3] extracted vendor-centroided data from scans 580–870 in each FAIMS replicate. We compared monoisotopic b/y predictions over charges 1–9 with the observed peaks. The isotope check used a spacing of 1.003355 Da divided by charge. The 2,000 shuffled controls used seed 163. The tryptic analysis read deposited mzML files [5] and allowed the monoisotopic or M+1 precursor at the reported charge. Product-ion comparisons used ±10 ppm unless stated otherwise.
+
+The chain test used 2+ SMGG precursors selected at the monoisotopic mass. We counted each side of a predicted cut once, even if both charges matched. The 20,000 controls shifted only the internal split, using 10,000 evenly spaced offsets in each direction. These are mass partitions, not distinct chemical structures. The spectra were inspected before scoring.
+
+### Reference sequences and pairing
+
+The sample metadata in MSV000096603 [5] link each strain to a RefSeq assembly [6]. The terminal SMGG matches were:
+
+- *E. cloacae* DSM 30054 — [GCF_000755525.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000755525.1/) · [WP_013098745.1](https://www.ncbi.nlm.nih.gov/protein/WP_013098745.1)
+- *E. fergusonii* DSM 13698 — [GCF_000026225.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000026225.1/) · [WP_000831540.1](https://www.ncbi.nlm.nih.gov/protein/WP_000831540.1)
+- *S. enterica* DSM 9386 — [GCF_008692845.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_008692845.1/) · [WP_000831527.1](https://www.ncbi.nlm.nih.gov/protein/WP_000831527.1)
+- *K. pneumoniae* DSM 30104 — [GCF_001590945.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001590945.1/) · [WP_002916849.1](https://www.ncbi.nlm.nih.gov/protein/WP_002916849.1)
+
+We queried bacterial reference proteomes in UniProtKB [4] for Pfam PF03738 or PF06693 [7], retaining entries linked to one proteome. The motif had to end at least three residues before the terminus. For each duplicated pair, we selected the best other-genus match by summed Jaccard similarity of ligase four-residue sequence words. We compared both possible partner assignments using three-residue words from the indicated tail or core region.
+
+### Reproducing the principal checks
+
+With the accompanying archive, scripts and `results/` files, run these offline checks using Python 3.12, NumPy, requests and lxml:
 
 ```text
 python audit163.py
@@ -151,4 +172,32 @@ python chain163.py ec14 kp14 se14 ferg14 ec38 kp38 se38 ferg38
 python families163.py --offline
 ```
 
-The final conclusion is conditional but specific: **the public data favor a terminal spermidine–malate model for YgiB and identify a direct enzyme–protein test. Conjecture 163 remains open at the level of enzyme causality and generality.**
+Saved outputs include `product_ions.csv`, `chain.csv`, `families.csv` and `pairs.csv`. The offline family command summarizes saved annotations; rebuilding the cohort and pairing analysis requires the UniProt sequences.
+
+### AI assistance
+
+Generative AI tools assisted with literature searches, hypothesis development, code generation and execution, interpretation of spectra, and drafting and editing this report. No new laboratory measurements were made. The proposed chemical structure and enzyme assignment have not been independently validated experimentally.
+
+## 9. References
+
+1. Claude Conjectures. [Bacterial ligases that attach spermidine to small peptides may also modify proteins encoded by neighboring genes](https://conjectures.claude.com/genome-gazing/163). *Genome Gazing*, conjecture 163, version 2, 17 December 2026. See Fig. 1 and the supporting spectral analysis.
+
+2. Kline JT, et al. Improved label-free quantification of intact proteoforms using field asymmetric ion mobility spectrometry. *Anal Chem.* 2023;95:9090–9096. [doi:10.1021/acs.analchem.3c01534](https://doi.org/10.1021/acs.analchem.3c01534) · [MassIVE MSV000091610](https://massive.ucsd.edu/ProteoSAFe/QueryMSV?id=MSV000091610).
+
+3. Hulstaert N, et al. ThermoRawFileParser: modular, scalable, and cross-platform RAW file conversion. *J Proteome Res.* 2020;19:537–542. [doi:10.1021/acs.jproteome.9b00328](https://doi.org/10.1021/acs.jproteome.9b00328) · [Software releases](https://github.com/compomics/ThermoRawFileParser/releases).
+
+4. The UniProt Consortium. UniProt: the Universal Protein Knowledgebase in 2025. *Nucleic Acids Res.* 2025;53:D609–D617. [doi:10.1093/nar/gkae1010](https://doi.org/10.1093/nar/gkae1010). Data: [UniProtKB](https://www.uniprot.org/), release 2026_04; *E. coli* [YgiB, P0ADT2](https://www.uniprot.org/uniprotkb/P0ADT2/entry) and [YjfM, P39295](https://www.uniprot.org/uniprotkb/P39295/entry).
+
+5. Abele M, et al. Proteomic diversity in bacteria: insights and implications for bacterial identification. *Mol Cell Proteomics.* 2025;24:100917. [doi:10.1016/j.mcpro.2025.100917](https://doi.org/10.1016/j.mcpro.2025.100917) · [MassIVE MSV000096603](https://massive.ucsd.edu/ProteoSAFe/QueryMSV?id=MSV000096603).
+
+6. O’Leary NA, et al. Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation. *Nucleic Acids Res.* 2016;44:D733–D745. [doi:10.1093/nar/gkv1189](https://doi.org/10.1093/nar/gkv1189). Versioned assemblies and protein records are listed in section 8.
+
+7. Paysan-Lafosse T, et al. The Pfam protein families database: embracing AI/ML. *Nucleic Acids Res.* 2025;53:D523–D534. [doi:10.1093/nar/gkae997](https://doi.org/10.1093/nar/gkae997). Families: [PF06693](https://www.ebi.ac.uk/interpro/entry/pfam/PF06693/), [PF03738](https://www.ebi.ac.uk/interpro/entry/pfam/PF03738/) and [PF05257](https://www.ebi.ac.uk/interpro/entry/pfam/PF05257/).
+
+8. Pederick JL, et al. *Escherichia coli* YgiC and YjfC possess peptide–spermidine ligase activity. *Biochemistry.* 2023;62:899–911. [doi:10.1021/acs.biochem.2c00592](https://doi.org/10.1021/acs.biochem.2c00592).
+
+9. Liu M, et al. Enzymatic combinatorial synthesis of E-64 and related cysteine protease inhibitors. *Nat Chem Biol.* 2025;21:1783–1793. [doi:10.1038/s41589-025-01907-2](https://doi.org/10.1038/s41589-025-01907-2).
+
+10. Dhamdhere G, Zgurskaya HI. Metabolic shutdown in *Escherichia coli* cells lacking the outer membrane channel TolC. *Mol Microbiol.* 2010;77:743–754. [doi:10.1111/j.1365-2958.2010.07245.x](https://doi.org/10.1111/j.1365-2958.2010.07245.x).
+
+11. Mateus A, et al. Transcriptional and post-transcriptional polar effects in bacterial gene deletion libraries. *mSystems.* 2021;6:e00813-21. [doi:10.1128/mSystems.00813-21](https://doi.org/10.1128/mSystems.00813-21) · [PRIDE PXD023945](https://www.ebi.ac.uk/pride/archive/projects/PXD023945).
