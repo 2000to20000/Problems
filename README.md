@@ -1,6 +1,6 @@
 # Problems
 
-Open problems, with the calculations and public-data checks behind them. My work is focused mostly on biology and spectroscopy, with occasional mathematics.
+Problems I've worked on, with the calculations and public-data checks behind them. My work is focused mostly on biology and spectroscopy, with occasional mathematics.
 
 Each problem is a folder under `problems/<domain>/<slug>/`. `README.md` is a short landing page. `REPORT.md` denotes a full write-up. The scripts and derived tables sit beside them. A row under Solved means the stated question is closed. A row under Partial Results means it is not.
 
@@ -10,7 +10,7 @@ The two biology folders include their write-ups, scripts, and derived tables. Ra
 
 ## Solved
 
-none for now.
+no entries yet.
 
 ## Partial Results
 
