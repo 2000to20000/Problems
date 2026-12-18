@@ -1,16 +1,16 @@
 # Problems
 
-Open problems, with the calculations and public-data checks behind them. The work is mostly biology and spectroscopy, with occasional mathematics.
+Open problems, with the calculations and public-data checks behind them. My work is focused mostly on biology and spectroscopy, with occasional mathematics.
 
-Each problem is a folder under `problems/<domain>/<slug>/`. `README.md` is a short landing page. `REPORT.md` is the full technical write-up. The scripts and derived tables sit beside them. A row under Solved means the stated question is closed. A row under Partial Results means it is not.
+Each problem is a folder under `problems/<domain>/<slug>/`. `README.md` is a short landing page. `REPORT.md` denotes a full write-up. The scripts and derived tables sit beside them. A row under Solved means the stated question is closed. A row under Partial Results means it is not.
 
-The layout follows the self-contained result folders of [solved-conjectures](https://github.com/1337isnot1337/solved-conjectures), adapted for laboratory and computational science.
+The layout is structured as self-contained reference folders.
 
 The two biology folders include their write-ups, scripts, and derived tables. Raw mass-spectrometry files, and the other public downloads named in the manifests, are not in the tree.
 
 ## Solved
 
-None yet.
+none for now.
 
 ## Partial Results
 
