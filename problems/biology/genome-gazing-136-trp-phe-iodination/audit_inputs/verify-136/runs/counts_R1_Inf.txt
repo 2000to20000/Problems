@@ -1,0 +1,5 @@
+run	R1_Inf
+file	Biodiversity_C_Baltica_T240_R1_Inf_27Jan16_Arwen_15-07-13.mzML.gz
+size_bytes	226531082
+ms1	8228
+ms2	46519

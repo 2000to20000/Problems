@@ -2,11 +2,11 @@
 
 Open problems, with the calculations and public-data checks behind them. The work is mostly biology and spectroscopy, with occasional mathematics.
 
-Each problem is a folder under `problems/<domain>/<slug>/`: a write-up (`README.md`), a reproduction guide (`REPRODUCE.md`), `scripts/`, and `data/`. The index below points at those folders. A row under Solved means the stated question is closed. A row under Partial Results means it is not.
+Each problem is a folder under `problems/<domain>/<slug>/` with a write-up, the scripts, and the derived tables those scripts check. The index below points at those folders. A row under Solved means the stated question is closed. A row under Partial Results means it is not.
 
 The layout follows the self-contained result folders of [solved-conjectures](https://github.com/1337isnot1337/solved-conjectures), adapted for laboratory and computational science.
 
-The two biology folders currently hold the write-ups only. Scripts, derived tables, and reproduction guides are not in the tree yet.
+The two biology folders include their write-ups, scripts, and derived tables. Raw mass-spectrometry files, and the other public downloads named in the manifests, are not in the tree.
 
 ## Solved
 

@@ -6,12 +6,11 @@ This repository records open problems and the evidence toward them, mainly in bi
 
 Put each problem at `problems/<domain>/<stable-slug>/`. One folder per question. Do not open a second folder for the same target.
 
-A complete folder contains:
+A complete folder is self-contained:
 
 - `README.md` — what the data establish and what is still open. Keep the open part visible.
-- `REPRODUCE.md` — how to rerun the calculations from the files in the folder and from the public archives they cite.
-- `scripts/` — the code that produces the tables.
-- `data/` — derived tables and other small files a reader needs to check the write-up.
+- A reproduction note (`REPRODUCE.md`, or the name the packet already uses) that says how to rerun the calculations from the files in the folder and from the public archives they cite.
+- The scripts and derived tables the write-up links, at those paths. Do not add an empty `scripts/` or `data/` directory when the packet already has its own layout.
 
 When you add or revise a problem, update its row in the root `README.md` in the same commit.
 

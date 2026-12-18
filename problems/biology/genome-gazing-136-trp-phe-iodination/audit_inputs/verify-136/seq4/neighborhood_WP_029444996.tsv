@@ -1,0 +1,32 @@
+rel	locus	protein_id	start	end	strand	product
+-15	M666_RS02700	WP_029444984.1	664934	665350	-	hypothetical protein
+-14	M666_RS02705	WP_029444985.1	665363	666205	-	pseudouridine synthase
+-13	M666_RS02710	WP_029444986.1	666305	667255	-	carbon-nitrogen hydrolase family protein
+-12	M666_RS02715	WP_024479044.1	667256	668161	-	geranylgeranylglycerol-phosphate geranylgeranyltransferase
+-11	M666_RS02720	WP_029444987.1	668173	669111	-	mevalonate kinase family protein
+-10	M666_RS02725	WP_029444988.1	669245	670339	-	diphosphomevalonate decarboxylase
+-9	M666_RS02730	WP_029444989.1	670439	670912	+	TspO/MBR family protein
+-8	M666_RS02735	WP_025613802.1	670905	671453	-	DUF1697 domain-containing protein
+-7	M666_RS02740	WP_029444990.1	671450	672745	-	BaiN/RdsA family NAD(P)/FAD-dependent oxidoreductase
+-6	M666_RS02745	WP_029444991.1	672749	673492	-	glycerophosphodiester phosphodiesterase
+-5	M666_RS02750	WP_029444992.1	673498	675369	-	alpha-amylase family glycosyl hydrolase
+-4	M666_RS02755	WP_029444993.1	675379	677691	-	maltose phosphorylase MdxK
+-3	M666_RS02760	WP_029444994.1	677757	678419	-	beta-phosphoglucomutase
+-2	M666_RS02765	WP_024479054.1	678439	679467	-	LacI family DNA-binding transcriptional regulator
+-1	M666_RS02770	WP_029444995.1	679815	682934	+	SusC/RagA family TonB-linked outer membrane protein
+0	M666_RS02775	WP_029444996.1	682944	684533	+	RagB/SusD family nutrient uptake outer membrane protein
+1	M666_RS02780	WP_029444997.1	684714	685601	-	GyrI-like domain-containing protein
+2	M666_RS02785	WP_029444998.1	685598	686947	-	vanadium-dependent haloperoxidase
+3	M666_RS02790	WP_029444999.1	686958	690209	-	VCBS repeat-containing protein
+4	M666_RS02795	WP_029445000.1	690202	693561	-	VCBS repeat-containing protein
+5	M666_RS02800	WP_024479062.1	693831	695420	-	solute:sodium symporter family transporter
+6	M666_RS02805	WP_029445001.1	695644	696495	+	YjiK family protein
+7	M666_RS02810	WP_029445002.1	696512	700225	-	metallophosphoesterase
+8	M666_RS02815	WP_029445003.1	700281	701483	+	Pycsar system effector family protein
+9	M666_RS02820	WP_029445004.1	701595	702683	+	sensor histidine kinase
+10	M666_RS02825	WP_029445005.1	702686	704005	+	sigma-54-dependent transcriptional regulator
+11	M666_RS02830	WP_029445006.1	704521	705810	+	Glu/Leu/Phe/Val family dehydrogenase
+12	M666_RS02835	WP_025613820.1	705843	706262	+	GreA/GreB family elongation factor
+13	M666_RS02840	WP_148307481.1	706270	706653	+	hypothetical protein
+14	M666_RS02845	WP_029445007.1	706659	709040	-	cell surface protein
+15	M666_RS02850	WP_029445008.1	709154	710047	+	metallophosphoesterase

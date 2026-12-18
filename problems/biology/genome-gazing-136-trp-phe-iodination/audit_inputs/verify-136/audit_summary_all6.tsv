@@ -1,0 +1,7 @@
+run	file	size_bytes	MS2	SusD_unmod_strict	SusD_I_strict	SusD_I2_strict	SusD_I+CH2_strict	SusD_I+HNCO_strict	control_unmod_strict	control_I_strict	control_I2_strict	control_I+CH2_strict	control_I+HNCO_strict	cys_unmod_strict	cys_CAM_strict	cys_propionamide_strict	SusD_unmod_strict_msgf_confirmed	ext_unmod_strict	ext_Ox_strict	ext_I_strict	ext_I_strict_msgf_confirmed	ext_I+Ox_strict	ext_I+Ox_strict_msgf_confirmed	ext_I2_strict	ext_I2_strict_msgf_confirmed	ext_I+CH2_strict	ext_I+CH2_strict_msgf_confirmed	ext_I+HNCO_strict	ext_I+HNCO_strict_msgf_confirmed	MS2_with_IW_immonium_15ppm	IW_immonium_ge5pct	IW_immonium_ge20pct
+R1_C	Biodiversity_C_Baltica_T240_R1_C_27Jan16_Arwen_15-07-13.mzML.gz	196977048	43803	14	0	0	0	0	457	0	0	0	0	4	0	0	8	37	4	1	0	0	0	0	0	0	0	1	0	37	10	5
+R1_Inf	Biodiversity_C_Baltica_T240_R1_Inf_27Jan16_Arwen_15-07-13.mzML.gz	226531082	46519	11	0	0	0	0	497	0	0	0	0	4	1	0	9	40	2	1	0	0	0	0	0	2	0	2	0	42	11	3
+R2_C	Biodiversity_C_Baltica_T240_R2_C_27Jan16_Arwen_15-07-13.mzML.gz	208006877	45206	8	0	0	0	0	505	0	0	0	0	4	0	0	7	27	3	0	0	0	0	0	0	1	0	2	0	49	14	3
+R2_Inf	Biodiversity_C_Baltica_T240_R2_Inf_27Jan16_Arwen_15-07-13.mzML.gz	210488847	45741	12	0	0	0	0	488	0	0	1	0	4	0	0	9	42	3	0	0	0	0	0	0	1	0	3	0	45	10	2
+R3_C	Biodiversity_C_Baltica_T240_R3_C_27Jan16_Arwen_15-07-13.mzML.gz	214459848	46018	13	0	0	0	0	498	0	0	1	0	3	1	0	9	50	3	0	0	0	0	0	0	0	0	0	0	50	10	3
+R3_Inf	Biodiversity_C_Baltica_T240_R3_Inf_27Jan16_Arwen_15-07-13.mzML.gz	223169160	46944	12	0	0	0	0	542	0	0	0	0	4	0	0	10	50	4	2	0	0	0	0	0	1	0	1	0	37	13	3

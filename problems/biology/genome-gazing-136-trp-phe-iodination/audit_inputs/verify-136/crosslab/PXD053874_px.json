@@ -1,0 +1,339 @@
+{
+  "contacts": [
+    {
+      "terms": [
+        {
+          "accession": "MS:1000586",
+          "name": "contact name",
+          "value": "Sjef Boeren"
+        },
+        {
+          "accession": "MS:1000589",
+          "name": "contact email",
+          "value": "sjef.boeren@wur.nl"
+        },
+        {
+          "accession": "MS:1000590",
+          "name": "contact affiliation",
+          "value": "Biochemistry"
+        },
+        {
+          "accession": "MS:1002037",
+          "name": "dataset submitter"
+        }
+      ]
+    },
+    {
+      "terms": [
+        {
+          "accession": "MS:1002332",
+          "name": "lab head"
+        },
+        {
+          "accession": "MS:1000586",
+          "name": "contact name",
+          "value": "Sjef Boeren"
+        },
+        {
+          "accession": "MS:1000589",
+          "name": "contact email",
+          "value": "sjef.boeren@wur.nl"
+        },
+        {
+          "accession": "MS:1000590",
+          "name": "contact affiliation",
+          "value": "Wageningen University"
+        }
+      ]
+    }
+  ],
+  "datasetFiles": [
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS07_sample_S1.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS15_sample_X1.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS11_sample_M1.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS06_sample_P4.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS13_sample_M3.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS04_sample_P2.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS03_sample_P1.raw"
+    },
+    {
+      "accession": "MS:1002849",
+      "name": "Search engine output file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/MQresult_HS3-18.zip"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS16_sample_X2.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS18_sample_X4.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS14_sample_M4.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS09_sample_S3.raw"
+    },
+    {
+      "accession": "MS:1002851",
+      "name": "Other type file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/checksum.txt"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS12_sample_M2.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS10_sample_S4.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS08_sample_S2.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS17_sample_X3.raw"
+    },
+    {
+      "accession": "MS:1002846",
+      "name": "Associated raw file URI",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874/HS05_sample_P3.raw"
+    }
+  ],
+  "datasetHistory": [
+    {
+      "PXPartner": "PRIDE",
+      "announcementXML": null,
+      "changeLogEntry": null,
+      "datasetIdentifier": "PXD053874",
+      "dataset_id": 53874,
+      "identifierDate": "2024-07-11T01:30:27Z",
+      "instrument": null,
+      "isLatestRevision": "N",
+      "keywordList": null,
+      "primarySubmitter": null,
+      "publication": null,
+      "reanalysisNumber": null,
+      "revisionDate": null,
+      "revisionNumber": 0,
+      "species": null,
+      "status": "ID requested",
+      "submissionDate": null,
+      "title": null
+    },
+    {
+      "PXPartner": null,
+      "announcementXML": "Submission_2025-09-07_16:25:44.695.xml",
+      "changeLogEntry": null,
+      "datasetIdentifier": "PXD053874",
+      "dataset_id": 53874,
+      "identifierDate": null,
+      "instrument": "Orbitrap Exploris 480",
+      "isLatestRevision": "Y",
+      "isReturnedVersion": "Y",
+      "keywordList": "submitter keyword: Microbial hitchhiking, structural colour, gliding motility, living materials; ",
+      "primarySubmitter": "Sjef Boeren",
+      "publication": "<a href=\"https://dx.doi.org/10.1093/ismeco/ycaf118\" target=\"_blank\">10.1093/ismeco/ycaf118</a>; <a href=\"https://www.ncbi.nlm.nih.gov/pubmed/40860567\" target=\"_blank\">Gavriilidou et al. (2025)</a>",
+      "reanalysisNumber": 0,
+      "revisionDate": null,
+      "revisionNumber": 1,
+      "species": "Pseudosulfitobacter pseudonitzschiae, Cellulophaga lytica",
+      "status": "announced",
+      "submissionDate": "2025-09-07T16:25:45Z",
+      "title": "Proteomic profiling of Pseudosulfitobacter pseudonitzschiae and Cellulophaga lytica in mono- and coculture."
+    }
+  ],
+  "datasetOrigins": [
+    {
+      "terms": [
+        {
+          "accession": "MS:1002868",
+          "name": "Original data"
+        }
+      ]
+    }
+  ],
+  "datasetSummary": {
+    "announceDate": "2025-09-08",
+    "hostingRepository": "PRIDE",
+    "terms": [
+      {
+        "accession": "MS:1002854",
+        "name": "Peer-reviewed dataset"
+      },
+      {
+        "accession": "MS:1002857",
+        "name": "Unsupported dataset by repository"
+      }
+    ]
+  },
+  "description": "This study was conducted in order to monitor the effect of coculture on the proteomes of both partners (Pseudosulfitobacter pseudonitzschiae and Cellulophaga lytica) and identify which proteins are involved in their asymmetric interactions.",
+  "fullDatasetLinks": [
+    {
+      "accession": "MS:1002852",
+      "name": "Dataset FTP location",
+      "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD053874"
+    },
+    {
+      "accession": "MS:1001930",
+      "name": "PRIDE project URI",
+      "value": "https://www.ebi.ac.uk/pride/archive/projects/PXD053874"
+    }
+  ],
+  "identifiers": [
+    {
+      "accession": "MS:1001919",
+      "name": "ProteomeXchange accession number",
+      "value": "PXD053874"
+    }
+  ],
+  "instruments": [
+    {
+      "accession": "MS:1003028",
+      "name": "Orbitrap Exploris 480"
+    }
+  ],
+  "keywords": [
+    {
+      "accession": "MS:1001925",
+      "name": "submitter keyword",
+      "value": "Microbial hitchhiking, structural colour, gliding motility, living materials"
+    }
+  ],
+  "modifications": [
+    {
+      "accession": "MOD:00417",
+      "name": "S-carboxamidoethyl-L-cysteine"
+    },
+    {
+      "accession": "MOD:00394",
+      "name": "acetylated residue"
+    },
+    {
+      "accession": "MOD:00425",
+      "name": "monohydroxylated residue"
+    },
+    {
+      "accession": "MOD:00400",
+      "name": "deamidated residue"
+    }
+  ],
+  "publications": [
+    {
+      "terms": [
+        {
+          "accession": "MS:1000879",
+          "name": "PubMed identifier",
+          "value": "40860567"
+        },
+        {
+          "accession": "MS:1002866",
+          "name": "Reference",
+          "value": "Gavriilidou A, Murace M, Portoghese M, Schouten S, Hamidjaja R, Escobar Doncel \u00c1, Boeren S, Giesbers M, Capoulade J, Vignolini S, Smidt H, Ingham CJ. &lt;i&gt;Pseudosulfitobacter pseudonitzschiae&lt;/i&gt; hitchhikes on gliding colonies of &lt;i&gt;Cellulophaga lytica&lt;/i&gt;. ISME Commun. 2025 5(1):ycaf118"
+        }
+      ]
+    },
+    {
+      "terms": [
+        {
+          "accession": "MS:1001922",
+          "name": "Digital Object Identifier (DOI)",
+          "value": "10.1093/ismeco/ycaf118"
+        }
+      ]
+    }
+  ],
+  "sdrf_metadata": {
+    "external_sdrf_data_url": null,
+    "external_sdrf_ui_url": null,
+    "sdrf_best_source": null,
+    "sdrf_data": null,
+    "sdrf_source": {
+      "agentic": {
+        "data_url": null,
+        "sdrf_data": null,
+        "ui_url": null
+      },
+      "curated": {
+        "data_url": null,
+        "sdrf_data": null,
+        "ui_url": null
+      },
+      "repository": {
+        "data_url": null,
+        "sdrf_data": null,
+        "ui_url": null
+      }
+    }
+  },
+  "species": [
+    {
+      "terms": [
+        {
+          "accession": "MS:1001469",
+          "name": "taxonomy: scientific name",
+          "value": "Pseudosulfitobacter pseudonitzschiae"
+        },
+        {
+          "accession": "MS:1001467",
+          "name": "taxonomy: NCBI TaxID",
+          "value": "1402135"
+        }
+      ]
+    },
+    {
+      "terms": [
+        {
+          "accession": "MS:1001469",
+          "name": "taxonomy: scientific name",
+          "value": "Cellulophaga lytica"
+        },
+        {
+          "accession": "MS:1001467",
+          "name": "taxonomy: NCBI TaxID",
+          "value": "979"
+        }
+      ]
+    }
+  ],
+  "title": "Proteomic profiling of Pseudosulfitobacter pseudonitzschiae and Cellulophaga lytica in mono- and coculture."
+}

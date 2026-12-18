@@ -1,0 +1,303 @@
+CDS count 3937
+target contig NZ_CP009976.1 index 548 of 3937
+
+=== Neighborhood +/-15 of WP_029444996.1 ===
+rel  locus          pid        start       end str   product                                                               
+ -15 M666_RS02700   WP_029444984.1    664934    665350 -     hypothetical protein
+ -14 M666_RS02705   WP_029444985.1    665363    666205 -     pseudouridine synthase
+ -13 M666_RS02710   WP_029444986.1    666305    667255 -     carbon-nitrogen hydrolase family protein
+ -12 M666_RS02715   WP_024479044.1    667256    668161 -     geranylgeranylglycerol-phosphate geranylgeranyltransferase
+ -11 M666_RS02720   WP_029444987.1    668173    669111 -     mevalonate kinase family protein
+ -10 M666_RS02725   WP_029444988.1    669245    670339 -     diphosphomevalonate decarboxylase
+  -9 M666_RS02730   WP_029444989.1    670439    670912 +     TspO/MBR family protein
+  -8 M666_RS02735   WP_025613802.1    670905    671453 -     DUF1697 domain-containing protein
+  -7 M666_RS02740   WP_029444990.1    671450    672745 -     BaiN/RdsA family NAD(P)/FAD-dependent oxidoreductase
+  -6 M666_RS02745   WP_029444991.1    672749    673492 -     glycerophosphodiester phosphodiesterase
+  -5 M666_RS02750   WP_029444992.1    673498    675369 -     alpha-amylase family glycosyl hydrolase
+  -4 M666_RS02755   WP_029444993.1    675379    677691 -     maltose phosphorylase MdxK
+  -3 M666_RS02760   WP_029444994.1    677757    678419 -     beta-phosphoglucomutase
+  -2 M666_RS02765   WP_024479054.1    678439    679467 -     LacI family DNA-binding transcriptional regulator
+  -1 M666_RS02770   WP_029444995.1    679815    682934 +     SusC/RagA family TonB-linked outer membrane protein
+  +0 M666_RS02775   WP_029444996.1    682944    684533 +     RagB/SusD family nutrient uptake outer membrane protein <<<
+  +1 M666_RS02780   WP_029444997.1    684714    685601 -     GyrI-like domain-containing protein
+  +2 M666_RS02785   WP_029444998.1    685598    686947 -     vanadium-dependent haloperoxidase
+  +3 M666_RS02790   WP_029444999.1    686958    690209 -     VCBS repeat-containing protein
+  +4 M666_RS02795   WP_029445000.1    690202    693561 -     VCBS repeat-containing protein
+  +5 M666_RS02800   WP_024479062.1    693831    695420 -     solute:sodium symporter family transporter
+  +6 M666_RS02805   WP_029445001.1    695644    696495 +     YjiK family protein
+  +7 M666_RS02810   WP_029445002.1    696512    700225 -     metallophosphoesterase
+  +8 M666_RS02815   WP_029445003.1    700281    701483 +     Pycsar system effector family protein
+  +9 M666_RS02820   WP_029445004.1    701595    702683 +     sensor histidine kinase
+ +10 M666_RS02825   WP_029445005.1    702686    704005 +     sigma-54-dependent transcriptional regulator
+ +11 M666_RS02830   WP_029445006.1    704521    705810 +     Glu/Leu/Phe/Val family dehydrogenase
+ +12 M666_RS02835   WP_025613820.1    705843    706262 +     GreA/GreB family elongation factor
+ +13 M666_RS02840   WP_148307481.1    706270    706653 +     hypothetical protein
+ +14 M666_RS02845   WP_029445007.1    706659    709040 -     cell surface protein
+ +15 M666_RS02850   WP_029445008.1    709154    710047 +     metallophosphoesterase
+
+=== All RagB/SusD family proteins ===
+count 28
+WP_029445454.1	M666_RS00165	-	RagB/SusD family nutrient uptake outer membrane protein
+WP_029445444.1	M666_RS00235	-	RagB/SusD family nutrient uptake outer membrane protein
+WP_029445348.1	M666_RS01045	+	SusD/RagB family nutrient-binding outer membrane lipoprotein
+WP_029445345.1	M666_RS01060	+	SusD/RagB family nutrient-binding outer membrane lipoprotein
+WP_029445328.1	M666_RS01160	-	SusD/RagB family nutrient-binding outer membrane lipoprotein
+WP_029445241.1	M666_RS01760	-	RagB/SusD family nutrient uptake outer membrane protein
+WP_029444857.1	M666_RS01815	-	RagB/SusD family nutrient uptake outer membrane protein
+WP_029444859.1	M666_RS01825	-	RagB/SusD family nutrient uptake outer membrane protein
+WP_029444918.1	M666_RS02175	-	RagB/SusD family nutrient uptake outer membrane protein
+WP_029444958.1	M666_RS02510	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_029444996.1	M666_RS02775	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_029447636.1	M666_RS04170	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_039326263.1	M666_RS04715	-	RagB/SusD family nutrient uptake outer membrane protein
+WP_029447431.1	M666_RS05475	-	SusD/RagB family nutrient-binding outer membrane lipoprotein
+WP_029447303.1	M666_RS06390	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_029447171.1	M666_RS07350	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_226989960.1	M666_RS07375	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_029446908.1	M666_RS09590	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_029446880.1	M666_RS09735	-	RagB/SusD family nutrient uptake outer membrane protein
+WP_029446845.1	M666_RS09920	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_029446843.1	M666_RS09935	-	SusD/RagB family nutrient-binding outer membrane lipoprotein
+WP_029446841.1	M666_RS09955	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_029445856.1	M666_RS10745	-	SusD/RagB family nutrient-binding outer membrane lipoprotein
+WP_029446288.1	M666_RS13460	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_024481288.1	M666_RS17445	-	RagB/SusD family nutrient uptake outer membrane protein
+WP_029445530.1	M666_RS19555	+	RagB/SusD family nutrient uptake outer membrane protein
+WP_029445509.1	M666_RS19670	-	RagB/SusD family nutrient uptake outer membrane protein
+WP_029445489.1	M666_RS19780	+	RagB/SusD family nutrient uptake outer membrane protein
+
+=== Neighbor scan for each SusD (+/-5, +/-10) ===
+WP_029445454.1 window+/-5 : 1 keyword hits
+    +1 M666_RS00170 WP_226989942.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445454.1 window+/-10 : 2 keyword hits
+    +1 M666_RS00170 WP_226989942.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+   +10 M666_RS00215 WP_029445448.1 | glycoside hydrolase family 16 protein | hits=['glycoside hydrolase']
+WP_029445444.1 window+/-5 : 3 keyword hits
+    -4 M666_RS00215 WP_029445448.1 | glycoside hydrolase family 16 protein | hits=['glycoside hydrolase']
+    -2 M666_RS00225 WP_034659465.1 | glycoside hydrolase family 16 protein | hits=['glycoside hydrolase']
+    +1 M666_RS00240 WP_029445443.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445444.1 window+/-10 : 3 keyword hits
+    -4 M666_RS00215 WP_029445448.1 | glycoside hydrolase family 16 protein | hits=['glycoside hydrolase']
+    -2 M666_RS00225 WP_034659465.1 | glycoside hydrolase family 16 protein | hits=['glycoside hydrolase']
+    +1 M666_RS00240 WP_029445443.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445348.1 window+/-5 : 2 keyword hits
+    -1 M666_RS01040 WP_029445349.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +2 M666_RS01055 WP_029445346.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445348.1 window+/-10 : 2 keyword hits
+    -1 M666_RS01040 WP_029445349.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +2 M666_RS01055 WP_029445346.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445345.1 window+/-5 : 2 keyword hits
+    -4 M666_RS01040 WP_029445349.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    -1 M666_RS01055 WP_029445346.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445345.1 window+/-10 : 2 keyword hits
+    -4 M666_RS01040 WP_029445349.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    -1 M666_RS01055 WP_029445346.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445328.1 window+/-5 : 1 keyword hits
+    +1 M666_RS01165 WP_029445327.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445328.1 window+/-10 : 1 keyword hits
+    +1 M666_RS01165 WP_029445327.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445241.1 window+/-5 : 1 keyword hits
+    +1 M666_RS01765 WP_029445240.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445241.1 window+/-10 : 4 keyword hits
+   -10 M666_RS01710 WP_024479221.1 | energy transducer TonB | hits=['TonB']
+    +1 M666_RS01765 WP_029445240.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +7 M666_RS01820 WP_029444858.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +9 M666_RS01830 WP_029444860.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029444857.1 window+/-5 : 3 keyword hits
+    -5 M666_RS01765 WP_029445240.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +1 M666_RS01820 WP_029444858.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +3 M666_RS01830 WP_029444860.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029444857.1 window+/-10 : 3 keyword hits
+    -5 M666_RS01765 WP_029445240.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +1 M666_RS01820 WP_029444858.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +3 M666_RS01830 WP_029444860.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029444859.1 window+/-5 : 2 keyword hits
+    -1 M666_RS01820 WP_029444858.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +1 M666_RS01830 WP_029444860.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029444859.1 window+/-10 : 3 keyword hits
+    -7 M666_RS01765 WP_029445240.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    -1 M666_RS01820 WP_029444858.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +1 M666_RS01830 WP_029444860.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029444918.1 window+/-5 : 3 keyword hits
+    -5 M666_RS02150 WP_029444913.1 | glycoside hydrolase family 43 protein | hits=['glycoside hydrolase']
+    -4 M666_RS02155 WP_029444914.1 | glycoside hydrolase family 16 protein | hits=['glycoside hydrolase']
+    +1 M666_RS02180 WP_029444919.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029444918.1 window+/-10 : 3 keyword hits
+    -5 M666_RS02150 WP_029444913.1 | glycoside hydrolase family 43 protein | hits=['glycoside hydrolase']
+    -4 M666_RS02155 WP_029444914.1 | glycoside hydrolase family 16 protein | hits=['glycoside hydrolase']
+    +1 M666_RS02180 WP_029444919.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029444958.1 window+/-5 : 2 keyword hits
+    -1 M666_RS02505 WP_029444957.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +3 M666_RS02525 WP_029444961.1 | glycoside hydrolase family 32 protein | hits=['glycoside hydrolase']
+WP_029444958.1 window+/-10 : 2 keyword hits
+    -1 M666_RS02505 WP_029444957.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +3 M666_RS02525 WP_029444961.1 | glycoside hydrolase family 32 protein | hits=['glycoside hydrolase']
+WP_029444996.1 window+/-5 : 3 keyword hits
+    -5 M666_RS02750 WP_029444992.1 | alpha-amylase family glycosyl hydrolase | hits=['glycosyl hydrolase']
+    -1 M666_RS02770 WP_029444995.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +2 M666_RS02785 WP_029444998.1 | vanadium-dependent haloperoxidase | hits=['haloperoxidase', 'vanadium', 'peroxidase', 'halo']
+WP_029444996.1 window+/-10 : 4 keyword hits
+    -7 M666_RS02740 WP_029444990.1 | BaiN/RdsA family NAD(P)/FAD-dependent oxidoreductase | hits=['FAD-dependent']
+    -5 M666_RS02750 WP_029444992.1 | alpha-amylase family glycosyl hydrolase | hits=['glycosyl hydrolase']
+    -1 M666_RS02770 WP_029444995.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +2 M666_RS02785 WP_029444998.1 | vanadium-dependent haloperoxidase | hits=['haloperoxidase', 'vanadium', 'peroxidase', 'halo']
+WP_029447636.1 window+/-5 : 2 keyword hits
+    -1 M666_RS04165 WP_029447637.1 | TonB-dependent receptor | hits=['TonB']
+    +4 M666_RS04190 WP_029447632.1 | TonB-dependent receptor | hits=['TonB']
+WP_029447636.1 window+/-10 : 2 keyword hits
+    -1 M666_RS04165 WP_029447637.1 | TonB-dependent receptor | hits=['TonB']
+    +4 M666_RS04190 WP_029447632.1 | TonB-dependent receptor | hits=['TonB']
+WP_039326263.1 window+/-5 : 1 keyword hits
+    +1 M666_RS04720 WP_029447554.1 | TonB-dependent receptor | hits=['TonB']
+WP_039326263.1 window+/-10 : 1 keyword hits
+    +1 M666_RS04720 WP_029447554.1 | TonB-dependent receptor | hits=['TonB']
+WP_029447431.1 window+/-5 : 1 keyword hits
+    +1 M666_RS05480 WP_029447430.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029447431.1 window+/-10 : 1 keyword hits
+    +1 M666_RS05480 WP_029447430.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029447303.1 window+/-5 : 1 keyword hits
+    -1 M666_RS06385 WP_029447304.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029447303.1 window+/-10 : 1 keyword hits
+    -1 M666_RS06385 WP_029447304.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029447171.1 window+/-5 : 2 keyword hits
+    -1 M666_RS07345 WP_039325338.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +4 M666_RS07370 WP_226989959.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029447171.1 window+/-10 : 4 keyword hits
+    -1 M666_RS07345 WP_039325338.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +4 M666_RS07370 WP_226989959.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +7 M666_RS07385 WP_029447165.1 | glycoside hydrolase family protein | hits=['glycoside hydrolase']
+    +8 M666_RS07390 WP_029447164.1 | glycoside hydrolase family 130 protein | hits=['glycoside hydrolase']
+WP_226989960.1 window+/-5 : 3 keyword hits
+    -1 M666_RS07370 WP_226989959.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +2 M666_RS07385 WP_029447165.1 | glycoside hydrolase family protein | hits=['glycoside hydrolase']
+    +3 M666_RS07390 WP_029447164.1 | glycoside hydrolase family 130 protein | hits=['glycoside hydrolase']
+WP_226989960.1 window+/-10 : 5 keyword hits
+    -6 M666_RS07345 WP_039325338.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    -1 M666_RS07370 WP_226989959.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +2 M666_RS07385 WP_029447165.1 | glycoside hydrolase family protein | hits=['glycoside hydrolase']
+    +3 M666_RS07390 WP_029447164.1 | glycoside hydrolase family 130 protein | hits=['glycoside hydrolase']
+    +6 M666_RS07405 WP_029447161.1 | heme-binding domain-containing protein | hits=['heme']
+WP_029446908.1 window+/-5 : 1 keyword hits
+    -1 M666_RS09585 WP_029446909.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029446908.1 window+/-10 : 1 keyword hits
+    -1 M666_RS09585 WP_029446909.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029446880.1 window+/-5 : 3 keyword hits
+    -5 M666_RS09710 WP_029446885.1 | glycoside hydrolase family 2 protein | hits=['glycoside hydrolase']
+    -4 M666_RS09715 WP_029446884.1 | glycoside hydrolase family 117 protein | hits=['glycoside hydrolase']
+    +1 M666_RS09740 WP_158400229.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029446880.1 window+/-10 : 7 keyword hits
+    -8 M666_RS09695 WP_029446888.1 | FAD-dependent oxidoreductase | hits=['FAD-dependent']
+    -7 M666_RS09700 WP_158400227.1 | glycoside hydrolase family 2 TIM barrel-domain containing protein | hits=['glycoside hydrolase']
+    -6 M666_RS09705 WP_029446886.1 | glycoside hydrolase family protein | hits=['glycoside hydrolase']
+    -5 M666_RS09710 WP_029446885.1 | glycoside hydrolase family 2 protein | hits=['glycoside hydrolase']
+    -4 M666_RS09715 WP_029446884.1 | glycoside hydrolase family 117 protein | hits=['glycoside hydrolase']
+    +1 M666_RS09740 WP_158400229.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +7 M666_RS09770 WP_029446873.1 | glycoside hydrolase family 2 protein | hits=['glycoside hydrolase']
+WP_029446845.1 window+/-5 : 5 keyword hits
+    -4 M666_RS09900 WP_029446849.1 | glycoside hydrolase family 117 protein | hits=['glycoside hydrolase']
+    -3 M666_RS09905 WP_029446848.1 | glycoside hydrolase family 2 TIM barrel-domain containing protein | hits=['glycoside hydrolase']
+    -1 M666_RS09915 WP_029446846.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +3 M666_RS09940 WP_024481415.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +5 M666_RS09950 WP_029446842.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029446845.1 window+/-10 : 7 keyword hits
+   -10 M666_RS09870 WP_029446855.1 | glycoside hydrolase family 3 C-terminal domain-containing protein | hits=['glycoside hydrolase']
+    -4 M666_RS09900 WP_029446849.1 | glycoside hydrolase family 117 protein | hits=['glycoside hydrolase']
+    -3 M666_RS09905 WP_029446848.1 | glycoside hydrolase family 2 TIM barrel-domain containing protein | hits=['glycoside hydrolase']
+    -1 M666_RS09915 WP_029446846.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +3 M666_RS09940 WP_024481415.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +5 M666_RS09950 WP_029446842.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +8 M666_RS09965 WP_029446839.1 | alpha-amylase family glycosyl hydrolase | hits=['glycosyl hydrolase']
+WP_029446843.1 window+/-5 : 4 keyword hits
+    -5 M666_RS09905 WP_029446848.1 | glycoside hydrolase family 2 TIM barrel-domain containing protein | hits=['glycoside hydrolase']
+    -3 M666_RS09915 WP_029446846.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +1 M666_RS09940 WP_024481415.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +3 M666_RS09950 WP_029446842.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029446843.1 window+/-10 : 7 keyword hits
+    -6 M666_RS09900 WP_029446849.1 | glycoside hydrolase family 117 protein | hits=['glycoside hydrolase']
+    -5 M666_RS09905 WP_029446848.1 | glycoside hydrolase family 2 TIM barrel-domain containing protein | hits=['glycoside hydrolase']
+    -3 M666_RS09915 WP_029446846.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +1 M666_RS09940 WP_024481415.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +3 M666_RS09950 WP_029446842.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +6 M666_RS09965 WP_029446839.1 | alpha-amylase family glycosyl hydrolase | hits=['glycosyl hydrolase']
+    +9 M666_RS09980 WP_029446836.1 | glycoside hydrolase family 13 protein | hits=['glycoside hydrolase']
+WP_029446841.1 window+/-5 : 4 keyword hits
+    -3 M666_RS09940 WP_024481415.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    -1 M666_RS09950 WP_029446842.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +2 M666_RS09965 WP_029446839.1 | alpha-amylase family glycosyl hydrolase | hits=['glycosyl hydrolase']
+    +5 M666_RS09980 WP_029446836.1 | glycoside hydrolase family 13 protein | hits=['glycoside hydrolase']
+WP_029446841.1 window+/-10 : 7 keyword hits
+   -10 M666_RS09900 WP_029446849.1 | glycoside hydrolase family 117 protein | hits=['glycoside hydrolase']
+    -9 M666_RS09905 WP_029446848.1 | glycoside hydrolase family 2 TIM barrel-domain containing protein | hits=['glycoside hydrolase']
+    -7 M666_RS09915 WP_029446846.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    -3 M666_RS09940 WP_024481415.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    -1 M666_RS09950 WP_029446842.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +2 M666_RS09965 WP_029446839.1 | alpha-amylase family glycosyl hydrolase | hits=['glycosyl hydrolase']
+    +5 M666_RS09980 WP_029446836.1 | glycoside hydrolase family 13 protein | hits=['glycoside hydrolase']
+WP_029445856.1 window+/-5 : 1 keyword hits
+    +1 M666_RS10750 WP_029445857.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445856.1 window+/-10 : 2 keyword hits
+    -7 M666_RS10710 WP_029445851.1 | haloacid dehalogenase type II | hits=['halogenase', 'halo']
+    +1 M666_RS10750 WP_029445857.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029446288.1 window+/-5 : 1 keyword hits
+    -1 M666_RS13455 WP_029446287.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029446288.1 window+/-10 : 1 keyword hits
+    -1 M666_RS13455 WP_029446287.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_024481288.1 window+/-5 : 1 keyword hits
+    +1 M666_RS17450 WP_029445156.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_024481288.1 window+/-10 : 2 keyword hits
+   -10 M666_RS17395 WP_029445161.1 | TonB-dependent receptor | hits=['TonB']
+    +1 M666_RS17450 WP_029445156.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445530.1 window+/-5 : 2 keyword hits
+    -2 M666_RS19545 WP_029445532.1 | CRTAC1 family protein | hits=['CRTAC']
+    -1 M666_RS19550 WP_029445531.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445530.1 window+/-10 : 4 keyword hits
+   -10 M666_RS19505 WP_316932432.1 | glycoside hydrolase family 127 protein | hits=['glycoside hydrolase']
+    -7 M666_RS19520 WP_029445538.1 | glycoside hydrolase family 127 protein | hits=['glycoside hydrolase']
+    -2 M666_RS19545 WP_029445532.1 | CRTAC1 family protein | hits=['CRTAC']
+    -1 M666_RS19550 WP_029445531.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+WP_029445509.1 window+/-5 : 5 keyword hits
+    -5 M666_RS19645 WP_226989935.1 | glycoside hydrolase family 3 protein | hits=['glycoside hydrolase']
+    -2 M666_RS19660 WP_029445511.1 | GH92 family glycosyl hydrolase | hits=['glycosyl hydrolase']
+    -1 M666_RS19665 WP_029445510.1 | glycosyl hydrolase 115 family protein | hits=['glycosyl hydrolase']
+    +1 M666_RS19675 WP_029445508.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +5 M666_RS19695 WP_029445504.1 | family 78 glycoside hydrolase catalytic domain | hits=['glycoside hydrolase']
+WP_029445509.1 window+/-10 : 6 keyword hits
+    -7 M666_RS19635 WP_158400261.1 | glycosyl hydrolase 115 family protein | hits=['glycosyl hydrolase']
+    -5 M666_RS19645 WP_226989935.1 | glycoside hydrolase family 3 protein | hits=['glycoside hydrolase']
+    -2 M666_RS19660 WP_029445511.1 | GH92 family glycosyl hydrolase | hits=['glycosyl hydrolase']
+    -1 M666_RS19665 WP_029445510.1 | glycosyl hydrolase 115 family protein | hits=['glycosyl hydrolase']
+    +1 M666_RS19675 WP_029445508.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +5 M666_RS19695 WP_029445504.1 | family 78 glycoside hydrolase catalytic domain | hits=['glycoside hydrolase']
+WP_029445489.1 window+/-5 : 4 keyword hits
+    -3 M666_RS19765 WP_039326118.1 | glycoside hydrolase family protein | hits=['glycoside hydrolase']
+    -2 M666_RS19770 WP_052206671.1 | glycoside hydrolase family 88 protein | hits=['glycoside hydrolase']
+    -1 M666_RS19775 WP_029445490.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +2 M666_RS19790 WP_029445487.1 | TonB-dependent receptor | hits=['TonB']
+WP_029445489.1 window+/-10 : 4 keyword hits
+    -3 M666_RS19765 WP_039326118.1 | glycoside hydrolase family protein | hits=['glycoside hydrolase']
+    -2 M666_RS19770 WP_052206671.1 | glycoside hydrolase family 88 protein | hits=['glycoside hydrolase']
+    -1 M666_RS19775 WP_029445490.1 | SusC/RagA family TonB-linked outer membrane protein | hits=['SusC', 'TonB']
+    +2 M666_RS19790 WP_029445487.1 | TonB-dependent receptor | hits=['TonB']
+
+=== Full +/-10 product list for WP_029444996.1 ===
+-10 M666_RS02725 WP_029444988.1 diphosphomevalonate decarboxylase
+ -9 M666_RS02730 WP_029444989.1 TspO/MBR family protein
+ -8 M666_RS02735 WP_025613802.1 DUF1697 domain-containing protein
+ -7 M666_RS02740 WP_029444990.1 BaiN/RdsA family NAD(P)/FAD-dependent oxidoreductase
+ -6 M666_RS02745 WP_029444991.1 glycerophosphodiester phosphodiesterase
+ -5 M666_RS02750 WP_029444992.1 alpha-amylase family glycosyl hydrolase
+ -4 M666_RS02755 WP_029444993.1 maltose phosphorylase MdxK
+ -3 M666_RS02760 WP_029444994.1 beta-phosphoglucomutase
+ -2 M666_RS02765 WP_024479054.1 LacI family DNA-binding transcriptional regulator
+ -1 M666_RS02770 WP_029444995.1 SusC/RagA family TonB-linked outer membrane protein
+ +0 M666_RS02775 WP_029444996.1 RagB/SusD family nutrient uptake outer membrane protein
+ +1 M666_RS02780 WP_029444997.1 GyrI-like domain-containing protein
+ +2 M666_RS02785 WP_029444998.1 vanadium-dependent haloperoxidase
+ +3 M666_RS02790 WP_029444999.1 VCBS repeat-containing protein
+ +4 M666_RS02795 WP_029445000.1 VCBS repeat-containing protein
+ +5 M666_RS02800 WP_024479062.1 solute:sodium symporter family transporter
+ +6 M666_RS02805 WP_029445001.1 YjiK family protein
+ +7 M666_RS02810 WP_029445002.1 metallophosphoesterase
+ +8 M666_RS02815 WP_029445003.1 Pycsar system effector family protein
+ +9 M666_RS02820 WP_029445004.1 sensor histidine kinase
++10 M666_RS02825 WP_029445005.1 sigma-54-dependent transcriptional regulator

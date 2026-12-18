@@ -1,0 +1,2 @@
+pass A targets: 195 SusD peptides, 30 controls, 15 Cys; 1170 combos. pass B: 7003 extended peptides, 39703 combos
+R2_C: MS1 7999, MS2 45206, passA rows 3221, passB rows 68675, MS2 with IW-imm within 15ppm: 49 (21.6s)

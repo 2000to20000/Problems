@@ -1,0 +1,12 @@
+196977048 data/Biodiversity_C_Baltica_T240_R1_C_27Jan16_Arwen_15-07-13.mzML.gz
+10511171 data/Biodiversity_C_Baltica_T240_R1_C_27Jan16_Arwen_15-07-13_msgfplus.mzid.gz
+226531082 data/Biodiversity_C_Baltica_T240_R1_Inf_27Jan16_Arwen_15-07-13.mzML.gz
+11126016 data/Biodiversity_C_Baltica_T240_R1_Inf_27Jan16_Arwen_15-07-13_msgfplus.mzid.gz
+208006877 data/Biodiversity_C_Baltica_T240_R2_C_27Jan16_Arwen_15-07-13.mzML.gz
+10832157 data/Biodiversity_C_Baltica_T240_R2_C_27Jan16_Arwen_15-07-13_msgfplus.mzid.gz
+210488847 data/Biodiversity_C_Baltica_T240_R2_Inf_27Jan16_Arwen_15-07-13.mzML.gz
+10915014 data/Biodiversity_C_Baltica_T240_R2_Inf_27Jan16_Arwen_15-07-13_msgfplus.mzid.gz
+214459848 data/Biodiversity_C_Baltica_T240_R3_C_27Jan16_Arwen_15-07-13.mzML.gz
+11016809 data/Biodiversity_C_Baltica_T240_R3_C_27Jan16_Arwen_15-07-13_msgfplus.mzid.gz
+223169160 data/Biodiversity_C_Baltica_T240_R3_Inf_27Jan16_Arwen_15-07-13.mzML.gz
+11186632 data/Biodiversity_C_Baltica_T240_R3_Inf_27Jan16_Arwen_15-07-13_msgfplus.mzid.gz
